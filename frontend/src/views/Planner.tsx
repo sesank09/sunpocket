@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ApiError, getPlan, getSite, listSites, type FieldProblem } from "../api/client";
+import { ApiError, getPlan, getSite, IN_BROWSER, listSites, type FieldProblem } from "../api/client";
 import type { PlanRequest, PlanResponse, Scenario, Site } from "../api/types";
 import { TripForm } from "../components/TripForm";
 import { toMinutes } from "../lib/time";
@@ -127,7 +127,13 @@ export function Planner() {
             )}
           </div>
         )}
-        {!site && !failure && <p className="loading">Loading the courtyard…</p>}
+        {!site && !failure && (
+          <p className="loading">
+            {IN_BROWSER
+              ? "Starting the planner in your browser. The first visit downloads a few megabytes…"
+              : "Loading the courtyard…"}
+          </p>
+        )}
         {site && (
           <div className="layout">
             <TripForm
@@ -158,6 +164,11 @@ export function Planner() {
           </div>
         )}
       </main>
+      {IN_BROWSER && (
+        <footer>
+          <p>This copy has no server. The Python planner is running inside your browser.</p>
+        </footer>
+      )}
     </>
   );
 }

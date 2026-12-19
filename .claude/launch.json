@@ -32,6 +32,20 @@
         "preview"
       ],
       "port": 4173
+    },
+    {
+      "name": "web-browser-only",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4180",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "frontend/dist-browser"
+      ],
+      "port": 4180
     }
   ]
 }

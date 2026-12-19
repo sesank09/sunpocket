@@ -1,7 +1,13 @@
 import type { PlanRequest, PlanResponse, Scenario, Site } from "./types";
 
 const BASE = (import.meta.env.VITE_API_BASE || "/api").replace(/\/+$/, "");
-const TIMEOUT_MS = 12_000;
+/** True in the build made by scripts/build_browser.py, which has no server. */
+export const IN_BROWSER = import.meta.env.VITE_PLANNER === "browser";
+// The in-browser planner downloads Python before its first answer.
+const TIMEOUT_MS = IN_BROWSER ? 90_000 : 12_000;
+
+const request = async (path: string, init: RequestInit): Promise<Response> =>
+  IN_BROWSER ? (await import("./inBrowser")).callInBrowser(path, init) : fetch(BASE + path, init);
 
 export interface FieldProblem {
   path: string;
@@ -22,7 +28,7 @@ async function send<T>(path: string, signal: AbortSignal, body?: unknown): Promi
   let response: Response;
   let data: unknown;
   try {
-    response = await fetch(BASE + path, {
+    response = await request(path, {
       signal: AbortSignal.any([signal, timeout]),
       ...(body === undefined
         ? {}
