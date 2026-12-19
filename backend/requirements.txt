@@ -1,0 +1,2 @@
+# Time zone data, in case the Lambda image has none. boto3 comes with the runtime.
+tzdata==2026.3

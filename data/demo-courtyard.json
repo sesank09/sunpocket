@@ -1,0 +1,64 @@
+{
+  "id": "courtyard-01",
+  "name": "Sample courtyard, New Delhi",
+  "latitude": 28.6139,
+  "longitude": 77.209,
+  "timezone": "Asia/Kolkata",
+  "northOrientationDeg": 0,
+  "modelVersion": "1.0.0",
+  "dataSource": "synthetic",
+  "assumptions": [
+    "This courtyard is invented. It is not a survey of a real place.",
+    "Buildings are plain boxes. Only their heights are treated as uncertain.",
+    "Trees, terrain, people and cloud are not modelled.",
+    "Sunlight is checked once a minute and trimmed by one minute at each end.",
+    "Walking times assume a slow pace of 0.5 metres per second.",
+    "Step-free status comes from the site data and must be checked in person."
+  ],
+  "bounds": {"xMin": 0, "xMax": 60, "yMin": 0, "yMax": 46},
+  "buildings": [
+    {"id": "south-hall", "name": "South hall", "xMin": 6, "xMax": 32, "yMin": -16, "yMax": -5, "heightMin": 11, "heightMax": 12},
+    {"id": "east-wing", "name": "East wing", "xMin": 62, "xMax": 72, "yMin": 2, "yMax": 30, "heightMin": 8, "heightMax": 10},
+    {"id": "library", "name": "Library", "xMin": 10, "xMax": 46, "yMin": 50, "yMax": 60, "heightMin": 13, "heightMax": 14},
+    {"id": "pavilion", "name": "Tea pavilion", "xMin": 33, "xMax": 37, "yMin": 14, "yMax": 18, "heightMin": 3, "heightMax": 4.5}
+  ],
+  "nodes": [
+    {"id": "entry", "name": "Main gate", "x": 46, "y": 0},
+    {"id": "gate-junction", "name": "Gate junction", "x": 46, "y": 10},
+    {"id": "ramp-junction", "name": "Garden ramp", "x": 44, "y": 28},
+    {"id": "east-junction", "name": "East walk", "x": 52, "y": 30},
+    {"id": "centre-junction", "name": "Centre lawn", "x": 29, "y": 30},
+    {"id": "west-junction", "name": "West lawn", "x": 12, "y": 30},
+    {"id": "lower-junction", "name": "Lower court", "x": 27, "y": 10},
+    {"id": "n-gate", "name": "Gate bench", "x": 52, "y": 14},
+    {"id": "n-neem", "name": "Neem bench", "x": 26, "y": 34},
+    {"id": "n-library", "name": "Library bench", "x": 44, "y": 42},
+    {"id": "n-pavilion", "name": "Pavilion bench", "x": 32, "y": 22},
+    {"id": "n-hall", "name": "Hall bench", "x": 18, "y": 8},
+    {"id": "n-west", "name": "West bench", "x": 8, "y": 38}
+  ],
+  "benches": [
+    {"id": "gate-bench", "name": "Gate bench", "x": 52, "y": 14, "seatZ": 0.8, "graphNodeId": "n-gate"},
+    {"id": "neem-bench", "name": "Neem bench", "x": 26, "y": 34, "seatZ": 0.8, "graphNodeId": "n-neem"},
+    {"id": "library-bench", "name": "Library bench", "x": 44, "y": 42, "seatZ": 0.8, "graphNodeId": "n-library"},
+    {"id": "pavilion-bench", "name": "Pavilion bench", "x": 32, "y": 22, "seatZ": 0.8, "graphNodeId": "n-pavilion"},
+    {"id": "hall-bench", "name": "Hall bench", "x": 18, "y": 8, "seatZ": 0.8, "graphNodeId": "n-hall"},
+    {"id": "west-bench", "name": "West bench", "x": 8, "y": 38, "seatZ": 0.8, "graphNodeId": "n-west"}
+  ],
+  "edges": [
+    {"id": "entry-walk", "name": "Gate walk", "from": "entry", "to": "gate-junction", "durationSec": 20, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "gate-spur", "name": "Gate bench path", "from": "gate-junction", "to": "n-gate", "durationSec": 14, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "garden-ramp", "name": "Garden ramp", "from": "gate-junction", "to": "ramp-junction", "durationSec": 36, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "ramp-path", "name": "Ramp path", "from": "ramp-junction", "to": "centre-junction", "durationSec": 30, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "east-walk", "name": "East walk", "from": "gate-junction", "to": "east-junction", "durationSec": 42, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "north-path", "name": "North path", "from": "east-junction", "to": "centre-junction", "durationSec": 46, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "library-spur", "name": "Library bench path", "from": "east-junction", "to": "n-library", "durationSec": 29, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "lower-path", "name": "Lower court path", "from": "gate-junction", "to": "lower-junction", "durationSec": 38, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "court-steps", "name": "Courtyard steps", "from": "gate-junction", "to": "centre-junction", "durationSec": 52, "stepFree": false, "open": true, "bidirectional": true},
+    {"id": "pavilion-spur", "name": "Pavilion bench path", "from": "centre-junction", "to": "n-pavilion", "durationSec": 17, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "neem-spur", "name": "Neem bench path", "from": "centre-junction", "to": "n-neem", "durationSec": 10, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "lawn-path", "name": "Lawn path", "from": "centre-junction", "to": "west-junction", "durationSec": 34, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "hall-spur", "name": "Hall bench path", "from": "lower-junction", "to": "n-hall", "durationSec": 18, "stepFree": true, "open": true, "bidirectional": true},
+    {"id": "west-gravel", "name": "West gravel path", "from": "west-junction", "to": "n-west", "durationSec": 18, "stepFree": "unknown", "open": true, "bidirectional": true}
+  ]
+}

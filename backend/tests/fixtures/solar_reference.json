@@ -1,0 +1,1925 @@
+{
+ "source": "pvlib 0.16.1, NREL SPA (nrel_numpy)",
+ "cases": [
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T00:17:00+00:00",
+   "azimuth": 85.1705,
+   "elevation": -9.2677
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T02:17:00+00:00",
+   "azimuth": 99.8479,
+   "elevation": 17.0491
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T04:17:00+00:00",
+   "azimuth": 119.5236,
+   "elevation": 41.8412
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T06:17:00+00:00",
+   "azimuth": 159.0849,
+   "elevation": 59.5761
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T08:17:00+00:00",
+   "azimuth": 216.5157,
+   "elevation": 55.7171
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T10:17:00+00:00",
+   "azimuth": 247.7486,
+   "elevation": 34.6616
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T12:17:00+00:00",
+   "azimuth": 264.9412,
+   "elevation": 9.1932
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T14:17:00+00:00",
+   "azimuth": 279.6741,
+   "elevation": -17.1387
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T16:17:00+00:00",
+   "azimuth": 299.4041,
+   "elevation": -41.9493
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T18:17:00+00:00",
+   "azimuth": 339.1035,
+   "elevation": -59.6577
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T20:17:00+00:00",
+   "azimuth": 36.5859,
+   "elevation": -55.7024
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-03-20T22:17:00+00:00",
+   "azimuth": 67.725,
+   "elevation": -34.5821
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T00:17:00+00:00",
+   "azimuth": 65.2567,
+   "elevation": 3.918
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T02:17:00+00:00",
+   "azimuth": 77.3943,
+   "elevation": 28.6799
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T04:17:00+00:00",
+   "azimuth": 89.2458,
+   "elevation": 54.7588
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T06:17:00+00:00",
+   "azimuth": 120.6325,
+   "elevation": 80.4192
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T08:17:00+00:00",
+   "azimuth": 259.4969,
+   "elevation": 70.4568
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T10:17:00+00:00",
+   "azimuth": 275.8218,
+   "elevation": 44.224
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T12:17:00+00:00",
+   "azimuth": 287.1973,
+   "elevation": 18.4943
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T14:17:00+00:00",
+   "azimuth": 300.6034,
+   "elevation": -5.6351
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T16:17:00+00:00",
+   "azimuth": 320.0993,
+   "elevation": -25.8138
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T18:17:00+00:00",
+   "azimuth": 349.6038,
+   "elevation": -37.2321
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T20:17:00+00:00",
+   "azimuth": 23.3976,
+   "elevation": -34.1639
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-06-21T22:17:00+00:00",
+   "azimuth": 48.7207,
+   "elevation": -18.4601
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T00:17:00+00:00",
+   "azimuth": 86.7939,
+   "elevation": -5.8624
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T02:17:00+00:00",
+   "azimuth": 101.7029,
+   "elevation": 20.3687
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T04:17:00+00:00",
+   "azimuth": 122.8272,
+   "elevation": 44.7341
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T06:17:00+00:00",
+   "azimuth": 166.3502,
+   "elevation": 60.5963
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T08:17:00+00:00",
+   "azimuth": 221.9043,
+   "elevation": 53.6061
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T10:17:00+00:00",
+   "azimuth": 250.2343,
+   "elevation": 31.5266
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T12:17:00+00:00",
+   "azimuth": 266.6383,
+   "elevation": 5.867
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T14:17:00+00:00",
+   "azimuth": 281.4831,
+   "elevation": -20.502
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T16:17:00+00:00",
+   "azimuth": 302.5244,
+   "elevation": -44.9758
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T18:17:00+00:00",
+   "azimuth": 346.2699,
+   "elevation": -60.9851
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T20:17:00+00:00",
+   "azimuth": 42.4233,
+   "elevation": -53.9426
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-09-23T22:17:00+00:00",
+   "azimuth": 70.7737,
+   "elevation": -31.7619
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T00:17:00+00:00",
+   "azimuth": 107.626,
+   "elevation": -17.5032
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T02:17:00+00:00",
+   "azimuth": 121.1814,
+   "elevation": 6.6099
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T04:17:00+00:00",
+   "azimuth": 140.9934,
+   "elevation": 26.4719
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T06:17:00+00:00",
+   "azimuth": 170.8604,
+   "elevation": 37.4247
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T08:17:00+00:00",
+   "azimuth": 204.523,
+   "elevation": 33.8009
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T10:17:00+00:00",
+   "azimuth": 229.4559,
+   "elevation": 17.7863
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T12:17:00+00:00",
+   "azimuth": 245.731,
+   "elevation": -4.547
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T14:17:00+00:00",
+   "azimuth": 257.7858,
+   "elevation": -29.5326
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T16:17:00+00:00",
+   "azimuth": 269.7339,
+   "elevation": -55.6454
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T18:17:00+00:00",
+   "azimuth": 304.0932,
+   "elevation": -81.1681
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T20:17:00+00:00",
+   "azimuth": 80.3943,
+   "elevation": -69.5773
+  },
+  {
+   "place": "New Delhi",
+   "latitude": 28.6139,
+   "longitude": 77.209,
+   "utc": "2026-12-20T22:17:00+00:00",
+   "azimuth": 96.2094,
+   "elevation": -43.3316
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T00:17:00+00:00",
+   "azimuth": 87.9575,
+   "elevation": -9.848
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T02:17:00+00:00",
+   "azimuth": 94.8711,
+   "elevation": 19.4214
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T04:17:00+00:00",
+   "azimuth": 105.201,
+   "elevation": 48.2068
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T06:17:00+00:00",
+   "azimuth": 142.0557,
+   "elevation": 73.5472
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T08:17:00+00:00",
+   "azimuth": 238.0812,
+   "elevation": 66.2753
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T10:17:00+00:00",
+   "azimuth": 259.2354,
+   "elevation": 38.8005
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T12:17:00+00:00",
+   "azimuth": 267.69,
+   "elevation": 9.8358
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T14:17:00+00:00",
+   "azimuth": 274.6607,
+   "elevation": -19.4656
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T16:17:00+00:00",
+   "azimuth": 285.0114,
+   "elevation": -48.2796
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T18:17:00+00:00",
+   "azimuth": 321.9868,
+   "elevation": -73.631
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T20:17:00+00:00",
+   "azimuth": 58.1647,
+   "elevation": -66.2482
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-03-20T22:17:00+00:00",
+   "azimuth": 79.1874,
+   "elevation": -38.7336
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T00:17:00+00:00",
+   "azimuth": 65.2447,
+   "elevation": -2.533
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T02:17:00+00:00",
+   "azimuth": 69.9097,
+   "elevation": 24.5972
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T04:17:00+00:00",
+   "azimuth": 68.3963,
+   "elevation": 52.02
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T06:17:00+00:00",
+   "azimuth": 36.7034,
+   "elevation": 76.7378
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T08:17:00+00:00",
+   "azimuth": 300.3309,
+   "elevation": 67.1861
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T10:17:00+00:00",
+   "azimuth": 289.8689,
+   "elevation": 40.3451
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T12:17:00+00:00",
+   "azimuth": 291.4691,
+   "elevation": 12.9619
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T14:17:00+00:00",
+   "azimuth": 298.4398,
+   "elevation": -13.6959
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T16:17:00+00:00",
+   "azimuth": 313.7665,
+   "elevation": -37.5387
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T18:17:00+00:00",
+   "azimuth": 346.9002,
+   "elevation": -52.6276
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T20:17:00+00:00",
+   "azimuth": 29.9883,
+   "elevation": -48.017
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-06-21T22:17:00+00:00",
+   "azimuth": 54.2391,
+   "elevation": -27.9667
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T00:17:00+00:00",
+   "azimuth": 88.5855,
+   "elevation": -6.1334
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T02:17:00+00:00",
+   "azimuth": 95.6692,
+   "elevation": 23.1033
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T04:17:00+00:00",
+   "azimuth": 107.1079,
+   "elevation": 51.7629
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T06:17:00+00:00",
+   "azimuth": 154.0939,
+   "elevation": 75.5291
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T08:17:00+00:00",
+   "azimuth": 242.7041,
+   "elevation": 63.0715
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T10:17:00+00:00",
+   "azimuth": 260.4577,
+   "elevation": 35.166
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T12:17:00+00:00",
+   "azimuth": 268.3987,
+   "elevation": 6.1789
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T14:17:00+00:00",
+   "azimuth": 275.4006,
+   "elevation": -23.1761
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T16:17:00+00:00",
+   "azimuth": 286.6348,
+   "elevation": -51.913
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T18:17:00+00:00",
+   "azimuth": 333.566,
+   "elevation": -75.9019
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T20:17:00+00:00",
+   "azimuth": 63.6387,
+   "elevation": -63.2542
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-09-23T22:17:00+00:00",
+   "azimuth": 81.0905,
+   "elevation": -35.2475
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T00:17:00+00:00",
+   "azimuth": 111.6189,
+   "elevation": -11.876
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T02:17:00+00:00",
+   "azimuth": 118.8102,
+   "elevation": 14.7138
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T04:17:00+00:00",
+   "azimuth": 134.5933,
+   "elevation": 38.3401
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T06:17:00+00:00",
+   "azimuth": 168.529,
+   "elevation": 52.8765
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T08:17:00+00:00",
+   "azimuth": 211.2576,
+   "elevation": 47.4904
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T10:17:00+00:00",
+   "azimuth": 234.8145,
+   "elevation": 27.1305
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T12:17:00+00:00",
+   "azimuth": 245.499,
+   "elevation": 1.9224
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T14:17:00+00:00",
+   "azimuth": 249.9874,
+   "elevation": -25.5058
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T16:17:00+00:00",
+   "azimuth": 248.1554,
+   "elevation": -52.9363
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T18:17:00+00:00",
+   "azimuth": 213.4274,
+   "elevation": -77.3085
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T20:17:00+00:00",
+   "azimuth": 119.405,
+   "elevation": -66.3285
+  },
+  {
+   "place": "Bengaluru",
+   "latitude": 12.9716,
+   "longitude": 77.5946,
+   "utc": "2026-12-20T22:17:00+00:00",
+   "azimuth": 109.8117,
+   "elevation": -39.408
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T00:17:00+00:00",
+   "azimuth": 338.3834,
+   "elevation": -24.4949
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T02:17:00+00:00",
+   "azimuth": 11.5676,
+   "elevation": -25.6035
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T04:17:00+00:00",
+   "azimuth": 43.4819,
+   "elevation": -19.5549
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T06:17:00+00:00",
+   "azimuth": 72.3192,
+   "elevation": -8.5281
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T08:17:00+00:00",
+   "azimuth": 99.458,
+   "elevation": 4.6076
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T10:17:00+00:00",
+   "azimuth": 127.5167,
+   "elevation": 16.4163
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T12:17:00+00:00",
+   "azimuth": 158.4723,
+   "elevation": 24.2577
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T14:17:00+00:00",
+   "azimuth": 191.5874,
+   "elevation": 25.4185
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T16:17:00+00:00",
+   "azimuth": 223.4722,
+   "elevation": 19.4456
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T18:17:00+00:00",
+   "azimuth": 252.3188,
+   "elevation": 8.5384
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T20:17:00+00:00",
+   "azimuth": 279.4846,
+   "elevation": -4.4669
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-03-20T22:17:00+00:00",
+   "azimuth": 307.5708,
+   "elevation": -16.3306
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T00:17:00+00:00",
+   "azimuth": 343.4159,
+   "elevation": -1.2807
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T02:17:00+00:00",
+   "azimuth": 10.8891,
+   "elevation": -1.9271
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T04:17:00+00:00",
+   "azimuth": 37.842,
+   "elevation": 3.6468
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T06:17:00+00:00",
+   "azimuth": 63.7266,
+   "elevation": 13.5639
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T08:17:00+00:00",
+   "azimuth": 89.7615,
+   "elevation": 26.1475
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T10:17:00+00:00",
+   "azimuth": 118.9166,
+   "elevation": 38.6951
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T12:17:00+00:00",
+   "azimuth": 154.9395,
+   "elevation": 47.5864
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T14:17:00+00:00",
+   "azimuth": 196.5323,
+   "elevation": 48.5612
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T16:17:00+00:00",
+   "azimuth": 234.1864,
+   "elevation": 41.0128
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T18:17:00+00:00",
+   "azimuth": 264.5023,
+   "elevation": 28.8864
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T20:17:00+00:00",
+   "azimuth": 290.8923,
+   "elevation": 16.0694
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-06-21T22:17:00+00:00",
+   "azimuth": 316.6454,
+   "elevation": 5.3798
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T00:17:00+00:00",
+   "azimuth": 342.5129,
+   "elevation": -24.8106
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T02:17:00+00:00",
+   "azimuth": 15.6863,
+   "elevation": -25.0481
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T04:17:00+00:00",
+   "azimuth": 47.2278,
+   "elevation": -18.2886
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T06:17:00+00:00",
+   "azimuth": 75.75,
+   "elevation": -6.9152
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T08:17:00+00:00",
+   "azimuth": 102.8857,
+   "elevation": 6.1574
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T10:17:00+00:00",
+   "azimuth": 131.2549,
+   "elevation": 17.5951
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T12:17:00+00:00",
+   "azimuth": 162.5899,
+   "elevation": 24.6491
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T14:17:00+00:00",
+   "azimuth": 195.7,
+   "elevation": 24.8108
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T16:17:00+00:00",
+   "azimuth": 227.1604,
+   "elevation": 18.0076
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T18:17:00+00:00",
+   "azimuth": 255.6219,
+   "elevation": 6.6635
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T20:17:00+00:00",
+   "azimuth": 282.7288,
+   "elevation": -6.4585
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-09-23T22:17:00+00:00",
+   "azimuth": 311.1175,
+   "elevation": -18.0581
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T00:17:00+00:00",
+   "azimuth": 336.4439,
+   "elevation": -47.7623
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T02:17:00+00:00",
+   "azimuth": 18.0601,
+   "elevation": -48.3923
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T04:17:00+00:00",
+   "azimuth": 55.4218,
+   "elevation": -40.5907
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T06:17:00+00:00",
+   "azimuth": 85.5148,
+   "elevation": -28.3712
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T08:17:00+00:00",
+   "azimuth": 111.8287,
+   "elevation": -15.5625
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T10:17:00+00:00",
+   "azimuth": 137.5967,
+   "elevation": -4.8976
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T12:17:00+00:00",
+   "azimuth": 164.3554,
+   "elevation": 1.7326
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T14:17:00+00:00",
+   "azimuth": 191.8293,
+   "elevation": 2.1322
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T16:17:00+00:00",
+   "azimuth": 218.7419,
+   "elevation": -3.7137
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T18:17:00+00:00",
+   "azimuth": 244.5966,
+   "elevation": -13.8952
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T20:17:00+00:00",
+   "azimuth": 270.6745,
+   "elevation": -26.5545
+  },
+  {
+   "place": "Reykjavik",
+   "latitude": 64.1466,
+   "longitude": -21.9426,
+   "utc": "2026-12-20T22:17:00+00:00",
+   "azimuth": 299.9969,
+   "elevation": -39.0559
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T00:17:00+00:00",
+   "azimuth": 41.9351,
+   "elevation": 48.2419
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T02:17:00+00:00",
+   "azimuth": 353.5774,
+   "elevation": 56.1804
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T04:17:00+00:00",
+   "azimuth": 309.8624,
+   "elevation": 43.9196
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T06:17:00+00:00",
+   "azimuth": 285.3546,
+   "elevation": 21.8024
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T08:17:00+00:00",
+   "azimuth": 267.9095,
+   "elevation": -2.9222
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T10:17:00+00:00",
+   "azimuth": 249.6212,
+   "elevation": -27.3062
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T12:17:00+00:00",
+   "azimuth": 221.6578,
+   "elevation": -48.0178
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T14:17:00+00:00",
+   "azimuth": 173.5474,
+   "elevation": -55.956
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T16:17:00+00:00",
+   "azimuth": 129.9533,
+   "elevation": -43.7686
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T18:17:00+00:00",
+   "azimuth": 105.4011,
+   "elevation": -21.687
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T20:17:00+00:00",
+   "azimuth": 87.902,
+   "elevation": 3.1853
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-03-20T22:17:00+00:00",
+   "azimuth": 69.5511,
+   "elevation": 27.3313
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T00:17:00+00:00",
+   "azimuth": 26.0079,
+   "elevation": 27.9954
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T02:17:00+00:00",
+   "azimuth": 354.5303,
+   "elevation": 32.5185
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T04:17:00+00:00",
+   "azimuth": 324.8923,
+   "elevation": 23.7514
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T06:17:00+00:00",
+   "azimuth": 303.2959,
+   "elevation": 5.8852
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T08:17:00+00:00",
+   "azimuth": 287.3518,
+   "elevation": -16.7549
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T10:17:00+00:00",
+   "azimuth": 272.8128,
+   "elevation": -41.204
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T12:17:00+00:00",
+   "azimuth": 251.0437,
+   "elevation": -65.8013
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T14:17:00+00:00",
+   "azimuth": 155.9419,
+   "elevation": -78.6888
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T16:17:00+00:00",
+   "azimuth": 99.5588,
+   "elevation": -57.7523
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T18:17:00+00:00",
+   "azimuth": 82.187,
+   "elevation": -32.9398
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T20:17:00+00:00",
+   "azimuth": 67.7095,
+   "elevation": -8.945
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-06-21T22:17:00+00:00",
+   "azimuth": 50.3323,
+   "elevation": 12.4925
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T00:17:00+00:00",
+   "azimuth": 36.8633,
+   "elevation": 50.0228
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T02:17:00+00:00",
+   "azimuth": 346.9897,
+   "elevation": 55.4848
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T04:17:00+00:00",
+   "azimuth": 306.0891,
+   "elevation": 41.3798
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T06:17:00+00:00",
+   "azimuth": 283.0086,
+   "elevation": 18.7575
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T08:17:00+00:00",
+   "azimuth": 265.7762,
+   "elevation": -6.0277
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T10:17:00+00:00",
+   "azimuth": 246.8058,
+   "elevation": -30.1506
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T12:17:00+00:00",
+   "azimuth": 216.6488,
+   "elevation": -49.8593
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T14:17:00+00:00",
+   "azimuth": 167.001,
+   "elevation": -55.2067
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T16:17:00+00:00",
+   "azimuth": 126.3402,
+   "elevation": -41.0895
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T18:17:00+00:00",
+   "azimuth": 103.3186,
+   "elevation": -18.445
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T20:17:00+00:00",
+   "azimuth": 86.1349,
+   "elevation": 6.4509
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-09-23T22:17:00+00:00",
+   "azimuth": 67.2382,
+   "elevation": 30.547
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T00:17:00+00:00",
+   "azimuth": 69.6768,
+   "elevation": 66.6775
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T02:17:00+00:00",
+   "azimuth": 331.2684,
+   "elevation": 78.2672
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T04:17:00+00:00",
+   "azimuth": 278.7297,
+   "elevation": 56.8445
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T06:17:00+00:00",
+   "azimuth": 261.6635,
+   "elevation": 32.0491
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T08:17:00+00:00",
+   "azimuth": 247.1564,
+   "elevation": 8.2006
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T10:17:00+00:00",
+   "azimuth": 229.5953,
+   "elevation": -13.1249
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T12:17:00+00:00",
+   "azimuth": 205.0204,
+   "elevation": -28.3447
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T14:17:00+00:00",
+   "azimuth": 173.4168,
+   "elevation": -32.4132
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T16:17:00+00:00",
+   "azimuth": 144.0193,
+   "elevation": -23.2296
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T18:17:00+00:00",
+   "azimuth": 122.682,
+   "elevation": -5.0412
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T20:17:00+00:00",
+   "azimuth": 106.8605,
+   "elevation": 17.6022
+  },
+  {
+   "place": "Sydney",
+   "latitude": -33.8688,
+   "longitude": 151.2093,
+   "utc": "2026-12-20T22:17:00+00:00",
+   "azimuth": 92.2808,
+   "elevation": 42.051
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T00:17:00+00:00",
+   "azimuth": 269.7096,
+   "elevation": -13.8887
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T02:17:00+00:00",
+   "azimuth": 269.5409,
+   "elevation": -43.8936
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T04:17:00+00:00",
+   "azimuth": 268.7519,
+   "elevation": -73.8963
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T06:17:00+00:00",
+   "azimuth": 91.3106,
+   "elevation": -76.0913
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T08:17:00+00:00",
+   "azimuth": 90.3415,
+   "elevation": -46.0891
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T10:17:00+00:00",
+   "azimuth": 90.1288,
+   "elevation": -16.0842
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T12:17:00+00:00",
+   "azimuth": 89.9972,
+   "elevation": 13.9873
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T14:17:00+00:00",
+   "azimuth": 89.8368,
+   "elevation": 43.9456
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T16:17:00+00:00",
+   "azimuth": 89.2817,
+   "elevation": 73.9391
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T18:17:00+00:00",
+   "azimuth": 270.9688,
+   "elevation": 76.0592
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T20:17:00+00:00",
+   "azimuth": 270.3186,
+   "elevation": 46.0652
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-03-20T22:17:00+00:00",
+   "azimuth": 270.181,
+   "elevation": 16.0995
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T00:17:00+00:00",
+   "azimuth": 294.1656,
+   "elevation": -14.1368
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T02:17:00+00:00",
+   "azimuth": 301.5364,
+   "elevation": -40.8432
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T04:17:00+00:00",
+   "azimuth": 329.5569,
+   "elevation": -62.7358
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T06:17:00+00:00",
+   "azimuth": 31.5737,
+   "elevation": -62.3822
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T08:17:00+00:00",
+   "azimuth": 58.767,
+   "elevation": -40.2572
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T10:17:00+00:00",
+   "azimuth": 65.9009,
+   "elevation": -13.5104
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T12:17:00+00:00",
+   "azimuth": 65.7544,
+   "elevation": 14.0244
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T14:17:00+00:00",
+   "azimuth": 58.211,
+   "elevation": 40.6462
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T16:17:00+00:00",
+   "azimuth": 30.1376,
+   "elevation": 62.4168
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T18:17:00+00:00",
+   "azimuth": 328.8273,
+   "elevation": 62.0949
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T20:17:00+00:00",
+   "azimuth": 301.5045,
+   "elevation": 40.109
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-06-21T22:17:00+00:00",
+   "azimuth": 294.1794,
+   "elevation": 13.4511
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T00:17:00+00:00",
+   "azimuth": 269.9392,
+   "elevation": -17.6484
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T02:17:00+00:00",
+   "azimuth": 269.7489,
+   "elevation": -47.6547
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T04:17:00+00:00",
+   "azimuth": 268.8558,
+   "elevation": -77.6589
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T06:17:00+00:00",
+   "azimuth": 90.8982,
+   "elevation": -72.3303
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T08:17:00+00:00",
+   "azimuth": 90.3443,
+   "elevation": -42.3253
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T10:17:00+00:00",
+   "azimuth": 90.2086,
+   "elevation": -12.3188
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T12:17:00+00:00",
+   "azimuth": 90.1499,
+   "elevation": 17.74
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T14:17:00+00:00",
+   "azimuth": 90.1434,
+   "elevation": 47.7115
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T16:17:00+00:00",
+   "azimuth": 90.404,
+   "elevation": 77.7078
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T18:17:00+00:00",
+   "azimuth": 269.5961,
+   "elevation": 72.2922
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T20:17:00+00:00",
+   "azimuth": 269.7217,
+   "elevation": 42.2975
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-09-23T22:17:00+00:00",
+   "azimuth": 269.671,
+   "elevation": 12.3458
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T00:17:00+00:00",
+   "azimuth": 245.6459,
+   "elevation": -14.9887
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T02:17:00+00:00",
+   "azimuth": 237.7058,
+   "elevation": -41.5821
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T04:17:00+00:00",
+   "azimuth": 208.2687,
+   "elevation": -62.9621
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T06:17:00+00:00",
+   "azimuth": 147.0639,
+   "elevation": -61.5096
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T08:17:00+00:00",
+   "azimuth": 121.0179,
+   "elevation": -39.1558
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T10:17:00+00:00",
+   "azimuth": 114.0661,
+   "elevation": -12.3898
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T12:17:00+00:00",
+   "azimuth": 114.2653,
+   "elevation": 15.1364
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T14:17:00+00:00",
+   "azimuth": 122.0002,
+   "elevation": 41.7349
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T16:17:00+00:00",
+   "azimuth": 151.2909,
+   "elevation": 63.2517
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T18:17:00+00:00",
+   "azimuth": 213.1992,
+   "elevation": 61.8486
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T20:17:00+00:00",
+   "azimuth": 239.2037,
+   "elevation": 39.4093
+  },
+  {
+   "place": "Quito",
+   "latitude": -0.1807,
+   "longitude": -78.4678,
+   "utc": "2026-12-20T22:17:00+00:00",
+   "azimuth": 245.9967,
+   "elevation": 12.6606
+  }
+ ]
+}

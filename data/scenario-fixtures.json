@@ -1,0 +1,48 @@
+{
+  "baseRequest": {
+    "siteId": "courtyard-01",
+    "date": "2026-12-20",
+    "startNode": "entry",
+    "earliestDeparture": "09:00",
+    "latestFinish": "11:00",
+    "durationMin": 30,
+    "stepFree": true
+  },
+  "scenarios": [
+    {
+      "name": "Default step-free request",
+      "changes": {},
+      "expect": { "status": "plan_found", "seatId": "neem-bench", "arrival": "09:02", "edges": ["entry-walk", "garden-ramp", "ramp-path", "neem-spur"] }
+    },
+    {
+      "name": "Steps allowed takes the shorter stair route",
+      "changes": { "stepFree": false },
+      "expect": { "status": "plan_found", "seatId": "neem-bench", "arrival": "09:02", "edges": ["entry-walk", "court-steps", "neem-spur"] }
+    },
+    {
+      "name": "Garden ramp closed takes the other step-free route",
+      "changes": { "scenario": { "closedEdges": ["garden-ramp"] } },
+      "expect": { "status": "plan_found", "seatId": "neem-bench", "arrival": "09:02", "edges": ["entry-walk", "east-walk", "north-path", "neem-spur"] }
+    },
+    {
+      "name": "Both step-free routes closed changes the seat and waits for sun",
+      "changes": { "scenario": { "closedEdges": ["garden-ramp", "east-walk"] } },
+      "expect": { "status": "plan_found", "seatId": "gate-bench", "arrival": "09:45", "edges": ["entry-walk", "gate-spur"] }
+    },
+    {
+      "name": "Main gate path closed leaves no plan",
+      "changes": { "scenario": { "closedEdges": ["entry-walk"] } },
+      "expect": { "status": "no_feasible_plan" }
+    },
+    {
+      "name": "After sunset there is no plan",
+      "changes": { "earliestDeparture": "19:00", "latestFinish": "21:00" },
+      "expect": { "status": "no_feasible_plan" }
+    },
+    {
+      "name": "Early morning picks the only seat in sun",
+      "changes": { "earliestDeparture": "07:00", "latestFinish": "08:00" },
+      "expect": { "status": "plan_found", "seatId": "hall-bench", "arrival": "07:12", "edges": ["entry-walk", "lower-path", "hall-spur"] }
+    }
+  ]
+}

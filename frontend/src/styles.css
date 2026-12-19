@@ -1,0 +1,631 @@
+/* Winter haze outside, marigold only where the sun is. Rani pink always means "you". */
+:root {
+  --ink: #16233a;
+  --ink-soft: #46556f;
+  --haze: #e4ebf2;
+  --surface: #f8fafc;
+  --line: #b9c6d6;
+  --sun: #f6b12c;
+  --sun-pale: #f5e3b3;
+  --shade: #6f82a6;
+  --you: #b4236a;
+  --name-column: 10.5rem;
+  color-scheme: light;
+  font-family: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  font-size: 106.25%;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--haze);
+}
+
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+p,
+ul,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style: none;
+}
+fieldset {
+  border: 0;
+  min-width: 0;
+}
+h2,
+legend {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+small {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+:focus-visible {
+  outline: 3px solid var(--you);
+  outline-offset: 2px;
+}
+
+/* Controls */
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  min-height: 2.75rem;
+  padding: 0.35rem 1rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 0.4rem;
+  background: transparent;
+  cursor: pointer;
+}
+button:hover {
+  background: #d5dfe9;
+}
+button.primary {
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+}
+button.primary:hover {
+  background: #2a3c5d;
+}
+select,
+input:is([type="date"], [type="time"], [type="number"]) {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.6rem;
+  border: 1.5px solid var(--ink-soft);
+  border-radius: 0.4rem;
+  background: #fff;
+}
+[aria-invalid="true"] {
+  border-color: var(--you) !important;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+input[type="checkbox"] {
+  flex: none;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin: 0;
+  accent-color: var(--ink);
+}
+input[type="range"] {
+  display: block;
+  accent-color: var(--ink);
+  cursor: pointer;
+}
+
+/* Frame */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem clamp(1rem, 3vw, 2.5rem);
+  background: var(--ink);
+  color: #fff;
+}
+.top div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1rem;
+}
+.top h1 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+.top button {
+  flex: none;
+  border-color: #8fa1bf;
+}
+.top button:hover {
+  background: #2a3c5d;
+}
+.top :focus-visible {
+  outline-color: var(--sun);
+}
+main {
+  max-width: 84rem;
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 2.25rem) clamp(1rem, 3vw, 2.5rem) 4rem;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 17.5rem minmax(0, 1fr);
+  gap: clamp(1.5rem, 3.5vw, 3.5rem);
+  align-items: start;
+}
+.result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.75rem;
+}
+.loading {
+  padding: 2rem 0;
+}
+.failure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--you);
+  border-radius: 0.4rem;
+  background: #fff;
+}
+
+/* Visit form */
+.trip {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.25rem;
+  border-radius: 0.6rem;
+  background: var(--surface);
+}
+.trip .pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.9rem 0.75rem;
+}
+.trip .pair > label {
+  min-width: 0;
+}
+.field-problem {
+  display: block;
+  color: var(--you);
+}
+.form-note:empty,
+.busy-note:empty {
+  display: none;
+}
+
+/* The answer */
+.answer {
+  display: grid;
+  gap: 0.7rem;
+  max-width: 46rem;
+}
+.answer h2 {
+  font-size: clamp(1.7rem, 3.6vw, 2.7rem);
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.answer b {
+  font-weight: 750;
+}
+.answer ul,
+.limits ul {
+  display: grid;
+  gap: 0.25rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+.busy-note {
+  margin-top: 0.5rem;
+  color: var(--ink-soft);
+}
+
+/* Courtyard */
+.scene {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.6rem;
+}
+.scene-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1.5rem;
+}
+.scene-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+.switch {
+  display: flex;
+}
+.switch button:first-child {
+  border-radius: 0.4rem 0 0 0.4rem;
+}
+.switch button:last-child {
+  border-left: 0;
+  border-radius: 0 0.4rem 0.4rem 0;
+}
+[aria-pressed="true"] {
+  background: var(--ink) !important;
+  color: #fff;
+}
+.scene-frame {
+  overflow: hidden;
+  border-radius: 0.6rem;
+  background: var(--sun-pale);
+}
+.plan-view {
+  display: block;
+  width: 100%;
+  height: min(32rem, 62vh);
+}
+.scene-3d {
+  height: min(32rem, 62vh);
+}
+.scene-note,
+.versions {
+  color: var(--ink-soft);
+}
+.plan-view text {
+  font-size: 2.6px;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  fill: var(--ink);
+}
+.plan-view .north {
+  font-size: 2.6px;
+  font-weight: 700;
+}
+.plan-view .building {
+  fill: var(--surface);
+  stroke: var(--ink);
+  stroke-width: 0.35;
+}
+.plan-view .building-name {
+  font-size: 2.2px;
+}
+.edge line {
+  stroke: #fff;
+  stroke-width: 1.1;
+  stroke-linecap: round;
+}
+.edge-limited line {
+  stroke-dasharray: 1 1.8;
+}
+.edge-closed line {
+  stroke: var(--ink-soft);
+  stroke-width: 0.35;
+}
+.plan-view .edge-closed text {
+  font-size: 4.5px;
+  font-weight: 700;
+}
+.route {
+  fill: none;
+  stroke: var(--you);
+  stroke-width: 1.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.route-start {
+  fill: #fff;
+  stroke: var(--you);
+  stroke-width: 0.8;
+}
+.seat {
+  stroke: var(--ink);
+  stroke-width: 0.4;
+}
+.seat-ring {
+  fill: #fff;
+  stroke: var(--you);
+  stroke-width: 0.7;
+}
+.plan-view .seat-name {
+  paint-order: stroke;
+  stroke: #ffffffd9;
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+.plan-view .seat-name.chosen {
+  font-weight: 750;
+}
+/* The day: one axis from slider to last seat */
+.day {
+  display: grid;
+  gap: 0.75rem;
+}
+.row {
+  display: grid;
+  grid-template-columns: var(--name-column) minmax(0, 1fr);
+  column-gap: 1.25rem;
+  align-items: center;
+}
+.row-name output,
+.height output {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.track {
+  position: relative;
+  height: 2rem;
+}
+.track > i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+.axis-row .row-name {
+  align-self: start;
+  line-height: 2rem;
+}
+.slider-track {
+  height: 3.6rem;
+}
+.slider-track input {
+  --thumb: 1.5rem;
+  position: absolute;
+  top: 0;
+  left: calc(var(--thumb) / -2);
+  width: calc(100% + var(--thumb));
+  height: 2rem;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+}
+.slider-track input::-webkit-slider-runnable-track {
+  height: 2rem;
+  background: linear-gradient(var(--ink-soft), var(--ink-soft)) center / 100% 2px no-repeat;
+}
+.slider-track input::-webkit-slider-thumb {
+  appearance: none;
+  width: var(--thumb);
+  height: var(--thumb);
+  margin-top: 0.25rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.slider-track input::-moz-range-track {
+  height: 2px;
+  background: var(--ink-soft);
+}
+.slider-track input::-moz-range-thumb {
+  width: var(--thumb);
+  height: var(--thumb);
+  border: 0;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.slider-track > .visit {
+  bottom: auto;
+  height: 2rem;
+  border-radius: 0.2rem;
+  background: #f3cfe0;
+}
+.ticks span {
+  position: absolute;
+  top: 2.1rem;
+  transform: translateX(-50%);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+}
+.seats {
+  display: grid;
+  gap: 1.1rem;
+}
+.seats .row-name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.seats .row-name button {
+  padding: 0.15rem 0.7rem;
+  font-weight: 700;
+}
+.seat-now,
+.row-note {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+.row-note {
+  grid-column: 2;
+}
+.best .row-note {
+  color: var(--ink);
+  font-weight: 700;
+}
+/* Height carries the meaning as well as colour: full is sun, a thin line is shade. */
+.spell {
+  background: var(--sun);
+}
+.spell.uncertain {
+  background: repeating-linear-gradient(115deg, var(--sun) 0 4px, var(--shade) 4px 8px);
+}
+.spell.blocked {
+  margin-block: 0.75rem;
+  background: var(--shade);
+}
+.track > .stay,
+.legend .stay {
+  border: 3px solid var(--you);
+  border-radius: 0.25rem;
+}
+.track > .stay {
+  top: -4px;
+  bottom: -4px;
+  min-width: 8px;
+}
+.track > .now {
+  top: -0.55rem;
+  bottom: -0.55rem;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--ink);
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.5rem;
+}
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.legend i {
+  width: 1.8rem;
+  height: 1.1rem;
+}
+.legend .blocked {
+  height: 0.4rem;
+}
+
+/* Comparison */
+.baseline {
+  display: grid;
+  gap: 0.75rem;
+}
+table {
+  width: 100%;
+  max-width: 46rem;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 0.55rem 1rem 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+tbody th {
+  width: 40%;
+  font-weight: 400;
+}
+.figure td {
+  font-size: 1.7rem;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+/* Changes to the courtyard */
+.challenge {
+  display: grid;
+  gap: 0.9rem;
+  padding: clamp(1rem, 2.5vw, 1.6rem);
+  border-radius: 0.6rem;
+  background: var(--surface);
+}
+.challenge-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  min-height: 2.75rem;
+}
+.challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: 1.5rem 3rem;
+}
+.plan-now {
+  font-weight: 700;
+}
+.challenge legend {
+  margin-bottom: 0.4rem;
+  font-size: 1.05rem;
+}
+.paths .on-route {
+  color: var(--you);
+  font-weight: 700;
+}
+.height {
+  display: block;
+  padding: 0.35rem 0 0.6rem;
+}
+.height > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.height input {
+  width: 100%;
+  height: 2rem;
+  margin: 0;
+}
+.limits {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 46rem;
+}
+
+@media (min-width: 60.01rem) and (min-height: 46rem) {
+  .trip {
+    position: sticky;
+    top: 1.25rem;
+  }
+}
+@media (max-width: 60rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 40rem) {
+  .day .row {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.9rem;
+  }
+  .day .row-note {
+    grid-column: 1;
+  }
+  .seats {
+    gap: 1.75rem;
+  }
+  .seats .row-name {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .slider-track {
+    margin-inline: 0.75rem;
+  }
+  .seats .track {
+    margin-inline: 0.75rem;
+  }
+  .plan-view,
+  .scene-3d {
+    height: 24rem;
+  }
+  .plan-view text {
+    font-size: 3.1px;
+  }
+  .plan-view .building-name {
+    font-size: 2.6px;
+  }
+  th,
+  td {
+    padding-right: 0.6rem;
+  }
+  .figure td {
+    font-size: 1.35rem;
+  }
+}

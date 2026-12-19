@@ -1,0 +1,222 @@
+{
+  "recordedAt": "2026-12-19T08:53:59+00:00",
+  "target": "local development server",
+  "commit": "uncommitted",
+  "engineVersion": "1.0.0",
+  "client": "Python 3.14.2 on Windows AMD64",
+  "baseRequest": {
+    "siteId": "courtyard-01",
+    "date": "2026-12-20",
+    "startNode": "entry",
+    "earliestDeparture": "09:00",
+    "latestFinish": "11:00",
+    "durationMin": 30,
+    "stepFree": true
+  },
+  "scenarios": [
+    {
+      "name": "Default step-free request",
+      "status": "plan_found",
+      "recommendation": {
+        "seatId": "neem-bench",
+        "departure": "09:00",
+        "arrival": "09:02",
+        "finish": "09:32",
+        "stayMin": 30,
+        "window": {
+          "start": "08:17",
+          "end": "17:25",
+          "minutes": 548
+        },
+        "route": {
+          "durationSec": 96,
+          "travelMin": 2,
+          "nodes": [
+            "entry",
+            "gate-junction",
+            "ramp-junction",
+            "centre-junction",
+            "n-neem"
+          ],
+          "edges": [
+            "entry-walk",
+            "garden-ramp",
+            "ramp-path",
+            "neem-spur"
+          ]
+        },
+        "reasons": [
+          "Clear sun from 08:17 to 17:25, even if every building is at its tallest estimate.",
+          "Every path on the route is recorded as step-free.",
+          "You can be in the sun here earlier than at any other seat that fits."
+        ]
+      }
+    },
+    {
+      "name": "Steps allowed takes the shorter stair route",
+      "status": "plan_found",
+      "recommendation": {
+        "seatId": "neem-bench",
+        "departure": "09:00",
+        "arrival": "09:02",
+        "finish": "09:32",
+        "stayMin": 30,
+        "window": {
+          "start": "08:17",
+          "end": "17:25",
+          "minutes": 548
+        },
+        "route": {
+          "durationSec": 82,
+          "travelMin": 2,
+          "nodes": [
+            "entry",
+            "gate-junction",
+            "centre-junction",
+            "n-neem"
+          ],
+          "edges": [
+            "entry-walk",
+            "court-steps",
+            "neem-spur"
+          ]
+        },
+        "reasons": [
+          "Clear sun from 08:17 to 17:25, even if every building is at its tallest estimate.",
+          "Shortest open route; it may include steps.",
+          "You can be in the sun here earlier than at any other seat that fits."
+        ]
+      }
+    },
+    {
+      "name": "Garden ramp closed takes the other step-free route",
+      "status": "plan_found",
+      "recommendation": {
+        "seatId": "neem-bench",
+        "departure": "09:00",
+        "arrival": "09:02",
+        "finish": "09:32",
+        "stayMin": 30,
+        "window": {
+          "start": "08:17",
+          "end": "17:25",
+          "minutes": 548
+        },
+        "route": {
+          "durationSec": 118,
+          "travelMin": 2,
+          "nodes": [
+            "entry",
+            "gate-junction",
+            "east-junction",
+            "centre-junction",
+            "n-neem"
+          ],
+          "edges": [
+            "entry-walk",
+            "east-walk",
+            "north-path",
+            "neem-spur"
+          ]
+        },
+        "reasons": [
+          "Clear sun from 08:17 to 17:25, even if every building is at its tallest estimate.",
+          "Every path on the route is recorded as step-free.",
+          "You can be in the sun here earlier than at any other seat that fits."
+        ]
+      }
+    },
+    {
+      "name": "Both step-free routes closed changes the seat and waits for sun",
+      "status": "plan_found",
+      "recommendation": {
+        "seatId": "gate-bench",
+        "departure": "09:44",
+        "arrival": "09:45",
+        "finish": "10:15",
+        "stayMin": 30,
+        "window": {
+          "start": "09:45",
+          "end": "15:21",
+          "minutes": 336
+        },
+        "route": {
+          "durationSec": 34,
+          "travelMin": 1,
+          "nodes": [
+            "entry",
+            "gate-junction",
+            "n-gate"
+          ],
+          "edges": [
+            "entry-walk",
+            "gate-spur"
+          ]
+        },
+        "reasons": [
+          "Clear sun from 09:45 to 15:21, even if every building is at its tallest estimate.",
+          "Every path on the route is recorded as step-free.",
+          "It is the only seat that fits your time, route and length of stay."
+        ]
+      }
+    },
+    {
+      "name": "Main gate path closed leaves no plan",
+      "status": "no_feasible_plan",
+      "recommendation": null
+    },
+    {
+      "name": "After sunset there is no plan",
+      "status": "no_feasible_plan",
+      "recommendation": null
+    },
+    {
+      "name": "Early morning picks the only seat in sun",
+      "status": "plan_found",
+      "recommendation": {
+        "seatId": "hall-bench",
+        "departure": "07:10",
+        "arrival": "07:12",
+        "finish": "07:42",
+        "stayMin": 30,
+        "window": {
+          "start": "07:12",
+          "end": "09:03",
+          "minutes": 111
+        },
+        "route": {
+          "durationSec": 76,
+          "travelMin": 2,
+          "nodes": [
+            "entry",
+            "gate-junction",
+            "lower-junction",
+            "n-hall"
+          ],
+          "edges": [
+            "entry-walk",
+            "lower-path",
+            "hall-spur"
+          ]
+        },
+        "reasons": [
+          "Clear sun from 07:12 to 09:03, even if every building is at its tallest estimate.",
+          "Every path on the route is recorded as step-free.",
+          "It is the only seat that fits your time, route and length of stay."
+        ]
+      }
+    }
+  ],
+  "latency": {
+    "uncached": {
+      "samples": 200,
+      "p50Ms": 90.0,
+      "p95Ms": 113.3
+    },
+    "cached": {
+      "samples": 200,
+      "p50Ms": 23.5,
+      "p95Ms": 32.4
+    }
+  }
+}

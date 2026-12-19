@@ -1,0 +1,163 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: SunPocket - accessibility-aware winter sunlight planner API
+
+Parameters:
+  AllowedOrigin:
+    Type: String
+    Default: http://localhost:5173
+    AllowedPattern: "^https?://[A-Za-z0-9.-]+(:[0-9]+)?$"
+    Description: The one browser origin allowed to call the API, with no trailing slash.
+  BudgetEmail:
+    Type: String
+    Default: ""
+    Description: Optional. Address for budget notifications. A budget warns; it does not stop spending.
+  MonthlyBudgetUsd:
+    Type: Number
+    Default: 5
+    MinValue: 1
+
+Conditions:
+  HasBudget: !Not [!Equals [!Ref BudgetEmail, ""]]
+
+Resources:
+  Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: [!Ref AllowedOrigin]
+        AllowMethods: [GET, POST, OPTIONS]
+        AllowHeaders: [content-type]
+        MaxAge: 600
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 10
+        DetailedMetricsEnabled: true
+
+  # Site JSON is shipped once, from data/, and unpacked by Lambda at /opt.
+  SiteData:
+    Type: AWS::Serverless::LayerVersion
+    Properties:
+      ContentUri: ../data
+      CompatibleRuntimes: [python3.14]
+      RetentionPolicy: Delete
+
+  Planner:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../backend
+      Handler: handler.lambda_handler
+      Runtime: python3.14
+      Architectures: [arm64]
+      MemorySize: 1024
+      Timeout: 10
+      Layers: [!Ref SiteData]
+      Environment:
+        Variables:
+          SUNPOCKET_DATA_DIR: /opt
+          SUNPOCKET_TABLE: !Ref Table
+      LoggingConfig:
+        LogGroup: !Ref PlannerLogs
+      Policies:
+        - Version: "2012-10-17"
+          Statement:
+            - Sid: ReadSitesAndCache
+              Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:Query]
+              Resource: !GetAtt Table.Arn
+            - Sid: WriteCacheOnly
+              Effect: Allow
+              Action: dynamodb:PutItem
+              Resource: !GetAtt Table.Arn
+              Condition:
+                ForAllValues:StringLike:
+                  dynamodb:LeadingKeys: ["CACHE#*"]
+      Events:
+        Health:
+          Type: HttpApi
+          Properties: { ApiId: !Ref Api, Method: GET, Path: /health }
+        Sites:
+          Type: HttpApi
+          Properties: { ApiId: !Ref Api, Method: GET, Path: /sites }
+        Site:
+          Type: HttpApi
+          Properties: { ApiId: !Ref Api, Method: GET, Path: "/sites/{id}" }
+        Plan:
+          Type: HttpApi
+          Properties: { ApiId: !Ref Api, Method: POST, Path: /plan }
+
+  PlannerLogs:
+    Type: AWS::Logs::LogGroup
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      RetentionInDays: 14
+
+  Table:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: pk, AttributeType: S }
+        - { AttributeName: sk, AttributeType: S }
+      KeySchema:
+        - { AttributeName: pk, KeyType: HASH }
+        - { AttributeName: sk, KeyType: RANGE }
+      TimeToLiveSpecification: { AttributeName: expiresAt, Enabled: true }
+
+  # The handler turns crashes into a 500 response, so watch its own metric
+  # as well as Lambda's, which only counts timeouts and unhandled failures.
+  PlanErrorAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: The planner returned a 500 for a plan request.
+      Namespace: SunPocket
+      MetricName: ServerErrors
+      Dimensions: [{ Name: Route, Value: plan }]
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+  LambdaErrorAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: The planner function timed out or failed to run.
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions: [{ Name: FunctionName, Value: !Ref Planner }]
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+  Budget:
+    Type: AWS::Budgets::Budget
+    Condition: HasBudget
+    Properties:
+      Budget:
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit: { Amount: !Ref MonthlyBudgetUsd, Unit: USD }
+      NotificationsWithSubscribers:
+        - Notification:
+            NotificationType: ACTUAL
+            ComparisonOperator: GREATER_THAN
+            Threshold: 80
+          Subscribers: [{ SubscriptionType: EMAIL, Address: !Ref BudgetEmail }]
+
+Outputs:
+  ApiUrl:
+    Description: Set this as VITE_API_BASE in Amplify.
+    Value: !Sub "https://${Api}.execute-api.${AWS::Region}.${AWS::URLSuffix}"
+  TableName:
+    Description: Pass this to scripts/seed_table.py.
+    Value: !Ref Table
+  LogGroupName:
+    Value: !Ref PlannerLogs

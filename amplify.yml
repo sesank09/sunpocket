@@ -1,0 +1,18 @@
+version: 1
+applications:
+  - appRoot: frontend
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - nvm install 24
+            - npm ci
+        build:
+          commands:
+            - test -n "$VITE_API_BASE" || (echo "Set VITE_API_BASE to the API URL in Amplify" && exit 1)
+            - npm run build
+      artifacts:
+        baseDirectory: dist
+        files: ["**/*"]
+      cache:
+        paths: [node_modules/**/*]
