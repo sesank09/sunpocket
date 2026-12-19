@@ -96,7 +96,12 @@ scripts/    AWS deployment, no-server build, smoke test, fixtures, table seeding
 
 ## Team
 
-B. Thambi Aashish (lead) and Sesank Reddy Yennam, for WeMakeDevs Winter Hacks 2026. AI coding tools and
-libraries are listed in [docs/contribution-log.md](docs/contribution-log.md).
+B. Thambi Aashish (lead) and Sesank Reddy Yennam, for WeMakeDevs Winter Hacks 2026.
+
+## AI use
+
+The team wrote the project blueprint. Claude Code, an AI coding tool, wrote the first version of the code,
+tests and documents from it. See [docs/contribution-log.md](docs/contribution-log.md) for the details and
+the libraries used. The planner itself uses no AI.
 
 MIT License.
