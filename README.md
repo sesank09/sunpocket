@@ -60,7 +60,7 @@ records logs, metrics and alarms, and Amplify hosts the frontend. Everything exc
 
 https://sesank09.github.io/sunpocket/ is on GitHub Pages and has no server. It runs the same handler and
 planner code as Lambda, unchanged, inside the visitor's browser using Pyodide (Python compiled to
-WebAssembly). It does not use AWS. The first visit downloads about 6 MB.
+WebAssembly). It does not use AWS. The first visit downloads about 7 MB.
 
 To update it, run `python scripts/build_browser.py --publish` after committing.
 
