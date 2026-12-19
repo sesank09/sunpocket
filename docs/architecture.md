@@ -22,6 +22,10 @@ day cache
 | DynamoDB | Stores site models and one computed day per site, date and geometry, for 7 days |
 | CloudWatch | Logs, duration and error metrics, two alarms |
 
+The [GitHub Pages site](https://sesank09.github.io/sunpocket/) replaces everything below the browser
+with a web worker. The worker calls the same `handler.py` through Pyodide, with the bundled site model and
+an in-memory cache. `scripts/build_browser.py` builds it.
+
 ## How a plan is made
 
 1. `model.py` validates the request and the site. It applies any scenario to a copy.

@@ -53,6 +53,17 @@ not AWS latency. Raw data: [evidence/local-api.json](evidence/local-api.json).
 | New geometry, shadows computed | 90.0 ms | 113.3 ms |
 | Saved shadows | 23.5 ms | 32.4 ms |
 
+## Live site
+
+https://sesank09.github.io/sunpocket/, checked on December 19, 2026. The planner runs in the browser, so this is not AWS evidence.
+
+- All seven saved scenarios gave the expected status, seat, arrival and route.
+- Closing the ramp, reset, the 3D view, and a 375 px wide screen worked. There were no console errors.
+- It loads nothing from other hosts.
+
+Planner time inside the browser, 40 requests each, same build served from the same computer:
+new geometry p50 108 ms, p95 204 ms; saved shadows p50 4 ms, p95 6.5 ms.
+
 ## Checked by hand in a browser
 
 Chromium-based browser, development and production builds, 1360 px and 375 px wide:
@@ -67,7 +78,7 @@ The 3D view logs one deprecation warning, `THREE.Clock`, from inside React Three
 
 ## Not done
 
-- Nothing has been deployed to AWS, so there is no live latency, CloudWatch or CORS evidence.
+- Nothing has been deployed to AWS, so there is no AWS latency, CloudWatch or CORS evidence.
 - No real courtyard has been measured or compared with photos.
 - Nobody has tried it in a usability session.
 - It has not been tested with a screen reader, or in Firefox or Safari.

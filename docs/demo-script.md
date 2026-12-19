@@ -15,7 +15,9 @@ scenarios, so they will match what you see.
 
 Before recording:
 
-- Record the AWS section only if it is deployed. Otherwise say it is running locally and show
-  `sam build` and the template.
+- Record the AWS section only if it is deployed. Otherwise show the template and `sam build`, and say:
+  "The live site runs our Python planner in the browser. The same code is packaged for AWS Lambda, but
+  we have not deployed it there."
+- The live link is https://sesank09.github.io/sunpocket/. Open it once beforehand so it starts quickly.
 - Add captions and check them.
 - Open the video link in a signed-out browser.

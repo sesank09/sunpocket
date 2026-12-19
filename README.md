@@ -2,6 +2,8 @@
 
 **Find the sun before it moves.**
 
+**Try it: https://sesank09.github.io/sunpocket/**
+
 SunPocket plans a short outdoor visit on a cold day. Given a courtyard, a starting point, the time you
 have and whether you need to avoid steps, it tells you which seat will be in the sun, when to leave and
 how to get there. If no seat fits, it says so and gives the reason for each one.
@@ -51,7 +53,16 @@ API Gateway and Lambda run the planner, DynamoDB holds site models and cached sh
 records logs, metrics and alarms, and Amplify hosts the frontend. Everything except Amplify is in
 [infra/template.yaml](infra/template.yaml). Steps are in [infra/deployment.md](infra/deployment.md).
 
-**Status: not deployed yet.**
+**Status: not deployed to AWS yet.** The template builds and passes its checks, and one command,
+`python scripts/deploy.py`, deploys it.
+
+## The live site
+
+https://sesank09.github.io/sunpocket/ is on GitHub Pages and has no server. It runs the same handler and
+planner code as Lambda, unchanged, inside the visitor's browser using Pyodide (Python compiled to
+WebAssembly). It does not use AWS. The first visit downloads about 6 MB.
+
+To update it, run `python scripts/build_browser.py --publish` after committing.
 
 ## Tests
 
@@ -80,7 +91,7 @@ frontend/   React app: api/, components/, scene/, views/
 data/       the courtyard, test scenarios, a saved response
 infra/      SAM template and deployment steps
 docs/       architecture, claims, validation, demo script, contributions
-scripts/    smoke test, fixtures, table seeding, sun position error
+scripts/    AWS deployment, no-server build, smoke test, fixtures, table seeding, sun position error
 ```
 
 ## Team

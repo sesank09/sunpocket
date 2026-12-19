@@ -94,7 +94,7 @@ This also deletes the table and logs. Delete the Amplify app in its console, the
 
 ## If you cannot deploy
 
-Run it locally as the README describes, and say in the demo that it is running locally. With Docker
+Use the GitHub Pages site the README links to, and say in the demo that it does not run on AWS. With Docker
 installed, `sam build --template infra/template.yaml` then `sam local start-api --port 8787` runs the
 same function in a Lambda container. The server in `backend/local_server.py` is not AWS, so do not
 present it as AWS.
